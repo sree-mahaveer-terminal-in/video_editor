@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%230b0b0d%22/%3E%3Cg%20fill%3D%22%23fff%22%3E%3Cpath%20d%3D%22M22%2017q0-9%2010-9t10%209h-4q0-5-6-5t-6%205z%22/%3E%3Crect%20x%3D%2214%22%20y%3D%2217%22%20width%3D%2236%22%20height%3D%225%22%20rx%3D%222%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2223%22%20width%3D%2230%22%20height%3D%2210%22%20rx%3D%223%22/%3E%3Crect%20x%3D%2217%22%20y%3D%2246%22%20width%3D%2230%22%20height%3D%2210%22%20rx%3D%223%22/%3E%3C/g%3E%3Crect%20x%3D%2217%22%20y%3D%2234.5%22%20width%3D%2230%22%20height%3D%2210%22%20rx%3D%223%22%20fill%3D%22%23ef2b2d%22/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Tiffin Order</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff8f0;color:#222;font:16px/1.4 system-ui,sans-serif}
+main{max-width:520px;margin:auto;padding:16px 14px 110px}
+h1{margin:6px 0;color:#c2410c;text-align:center}
+.s{text-align:center;color:#666;margin:0 0 14px}
+.i,.f{background:#fff;border:1px solid #f0e0d0;border-radius:12px;padding:12px;margin-bottom:10px}
+.i{display:flex;align-items:center;gap:10px}
+.i span{flex:1}
+.i b{display:block;color:#c2410c}
+.i button{width:40px;height:40px;border:0;border-radius:10px;background:#c2410c;color:#fff;font-size:22px}
+.i output{width:24px;text-align:center;font-weight:700}
+input,textarea,select{width:100%;padding:11px;margin-top:8px;border:1px solid #ddd;border-radius:8px;font:inherit}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #eee;padding:10px 14px}
+.bar button{display:block;width:100%;max-width:520px;margin:auto;border:0;border-radius:12px;padding:15px;background:#15803d;color:#fff;font-size:18px;font-weight:700}
+#msg{color:#b91c1c;text-align:center;min-height:22px}
+
+body{background:#f3f4f6}
+main{max-width:520px;padding:0 0 100px}
+header{position:sticky;top:0;background:#9a3412;color:#fff;padding:12px 14px;z-index:2}
+header h1{margin:0;color:#fff;font-size:21px;text-align:left}
+header p{margin:2px 0 8px;font-size:13px;opacity:.85}
+header input{margin:0;border:0}
+#cats{display:flex;gap:8px;overflow-x:auto;padding:12px 12px 4px}
+#cats button{border:1px solid #ddd;background:#fff;border-radius:20px;padding:7px 14px;white-space:nowrap;font:inherit}
+#cats button.on{background:#9a3412;color:#fff;border-color:#9a3412}
+#menu{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px}
+.i{flex-direction:column;align-items:stretch;gap:6px;margin:0;padding:10px}
+.i[hidden],[hidden]{display:none!important}
+.pic{font-size:52px;text-align:center;background:#fff7ed;border-radius:10px;padding:14px 0}
+.i span{flex:none}
+.q{display:flex;align-items:center;justify-content:space-between}
+.q button{width:38px;height:36px}
+.add{width:100%!important;font-size:15px!important;font-weight:700}
+.f{margin:6px 12px}
+.f h2{margin:0;font-size:17px}
+
+body{background:#fdf6ec}
+header{background:linear-gradient(135deg,#7c1d0b,#c2410c 60%,#f59e0b);border-radius:0 0 22px 22px;padding:16px;box-shadow:0 6px 18px #7c1d0b44}
+header h1{font:700 25px/1.2 Georgia,serif;letter-spacing:.3px}
+header input{border-radius:30px;padding:12px 18px}
+.i{border:0;border-radius:18px;box-shadow:0 4px 14px #7c1d0b1a}
+.pic{padding:6px;background:radial-gradient(circle,#fff,#ffedd5);border-radius:14px}
+.pic svg{display:block;width:100%;height:auto}
+.i span{font-weight:600}
+.add{border-radius:30px!important;background:#fff!important;color:#c2410c!important;border:2px solid #c2410c!important}
+.q button{border-radius:50%}
+.f{border:0;border-radius:18px;box-shadow:0 4px 14px #7c1d0b1a}
+.bar button{border-radius:30px;box-shadow:0 4px 14px #15803d55}
+#cats button.on{background:#7c1d0b}
+#lang{float:right;width:auto;margin:0;padding:6px;border-radius:20px}
+#upi{text-align:center}
+#qr{max-width:220px;width:100%}
+#upilink{display:block;margin-top:8px;font-weight:700;color:#c2410c}
+header{overflow:hidden;text-align:center;border-bottom:4px solid #fbbf24}
+header::before,header::after{content:"";position:absolute;border-radius:50%;border:14px solid #ffffff1f;width:110px;height:110px;pointer-events:none}
+header::before{left:-55px;top:-45px}header::after{right:-40px;bottom:-60px}
+header h1{clear:both;text-align:center;color:#fff7ed;text-shadow:0 2px 6px #0006;font-size:27px}
+header h1::after{content:"❖ ❖ ❖";display:block;font-size:11px;color:#fbbf24;letter-spacing:6px;margin-top:2px}
+header input{position:relative;z-index:1}
+#bill{width:100%;margin-top:10px;padding:13px;border:2px solid #c2410c;border-radius:30px;background:#fff;color:#c2410c;font:700 16px system-ui}
+.pic img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+</style>
+</head>
+<body>
+<main>
+<header><select id="lang" aria-label="Language"><option value="en">English</option><option value="hi">हिन्दी</option><option value="or">ଓଡ଼ିଆ</option></select><h1 id="shop"></h1><p id="info"></p><input id="find" type="search" placeholder="Search for food"></header>
+<div id="cats"></div>
+<div id="menu"></div>
+<form class="f" id="form">
+  <h2>Delivery details</h2>
+  <input id="n" placeholder="Your name" autocomplete="name">
+  <input id="p" placeholder="Mobile number (10 digits)" inputmode="numeric" autocomplete="tel">
+  <select id="t"><option value="Delivery">Delivery</option><option value="Pickup">Pickup</option></select>
+  <textarea id="a" rows="2" placeholder="Delivery address"></textarea>
+  <input id="pin" placeholder="PIN code (6 digits)" inputmode="numeric" maxlength="6" autocomplete="postal-code">
+  <input id="note" placeholder="Note (optional)">
+  <h2 id="payh">Payment</h2>
+  <select id="pay"><option value="cod">Cash on delivery</option><option value="upi">UPI / QR</option></select>
+  <div id="upi" hidden><p id="upit"></p><img id="qr" alt="UPI QR" hidden><a id="upilink" hidden></a></div>
+  <button type="button" id="bill"></button>
+</form>
+<div id="msg" role="alert"></div>
+</main>
+<div class="bar"><button id="go">Order on WhatsApp · ₹0</button></div>
+<script>
+/* ===== YOUR DETAILS: change only this part ===== */
+const SHOP='Google Tiffin Stall';
+const INFO="Sample menu. Order time: 7 AM to 10 AM";
+const WHATSAPP='916371542317';   // 91 followed by the 10 digit number
+const PINCODES=[];   // your delivery PIN, e.g. ['560001']. Empty = PIN is optional
+const UPI_ID='';     // your UPI ID, e.g. 'name@bank'
+const QR_IMAGE='';   // your shop QR photo kept beside this file, e.g. 'qr.png'
+/* name, price, category, picture */
+const ART={"⚪": "<svg viewBox=\"0 0 120 90\"><ellipse cx=\"60\" cy=\"62\" rx=\"54\" ry=\"23\" fill=\"#d6d9de\"/><ellipse cx=\"60\" cy=\"59\" rx=\"50\" ry=\"20\" fill=\"#3f7d3a\"/><ellipse cx=\"40\" cy=\"48\" rx=\"18\" ry=\"11\" fill=\"#d9d4c3\"/><ellipse cx=\"40\" cy=\"45\" rx=\"18\" ry=\"11\" fill=\"#fffdf5\"/><ellipse cx=\"70\" cy=\"46\" rx=\"18\" ry=\"11\" fill=\"#d9d4c3\"/><ellipse cx=\"70\" cy=\"43\" rx=\"18\" ry=\"11\" fill=\"#fffdf5\"/><ellipse cx=\"45\" cy=\"65\" rx=\"18\" ry=\"11\" fill=\"#d9d4c3\"/><ellipse cx=\"45\" cy=\"62\" rx=\"18\" ry=\"11\" fill=\"#fffdf5\"/><ellipse cx=\"75\" cy=\"64\" rx=\"18\" ry=\"11\" fill=\"#d9d4c3\"/><ellipse cx=\"75\" cy=\"61\" rx=\"18\" ry=\"11\" fill=\"#fffdf5\"/><circle cx=\"96\" cy=\"58\" r=\"10\" fill=\"#eee\"/><circle cx=\"96\" cy=\"58\" r=\"7\" fill=\"#8bc34a\"/></svg>", "🍩": "<svg viewBox=\"0 0 120 90\"><ellipse cx=\"60\" cy=\"62\" rx=\"54\" ry=\"23\" fill=\"#d6d9de\"/><ellipse cx=\"60\" cy=\"59\" rx=\"50\" ry=\"20\" fill=\"#3f7d3a\"/><ellipse cx=\"42\" cy=\"52\" rx=\"20\" ry=\"15\" fill=\"#b86b1f\"/><ellipse cx=\"42\" cy=\"50\" rx=\"17\" ry=\"12\" fill=\"#e09a3a\"/><ellipse cx=\"42\" cy=\"50\" rx=\"5\" ry=\"4\" fill=\"#8a4b12\"/><ellipse cx=\"75\" cy=\"58\" rx=\"20\" ry=\"15\" fill=\"#b86b1f\"/><ellipse cx=\"75\" cy=\"56\" rx=\"17\" ry=\"12\" fill=\"#e09a3a\"/><ellipse cx=\"75\" cy=\"56\" rx=\"5\" ry=\"4\" fill=\"#8a4b12\"/></svg>", "🥞": "<svg viewBox=\"0 0 120 90\"><ellipse cx=\"60\" cy=\"62\" rx=\"54\" ry=\"23\" fill=\"#d6d9de\"/><ellipse cx=\"60\" cy=\"59\" rx=\"50\" ry=\"20\" fill=\"#3f7d3a\"/><path d=\"M10 66Q55 8 112 40Q75 50 62 76Z\" fill=\"#c97a22\"/><path d=\"M19 62Q55 20 102 41Q70 49 60 69Z\" fill=\"#eaa63f\"/><circle cx=\"94\" cy=\"66\" r=\"10\" fill=\"#eee\"/><circle cx=\"94\" cy=\"66\" r=\"7\" fill=\"#8bc34a\"/></svg>", "🫓": "<svg viewBox=\"0 0 120 90\"><ellipse cx=\"60\" cy=\"62\" rx=\"54\" ry=\"23\" fill=\"#d6d9de\"/><ellipse cx=\"60\" cy=\"59\" rx=\"50\" ry=\"20\" fill=\"#3f7d3a\"/><circle cx=\"38\" cy=\"46\" r=\"21\" fill=\"#d9912f\"/><ellipse cx=\"35\" cy=\"42\" rx=\"15\" ry=\"12\" fill=\"#f4bd5a\"/><circle cx=\"56\" cy=\"62\" r=\"21\" fill=\"#d9912f\"/><ellipse cx=\"53\" cy=\"58\" rx=\"15\" ry=\"12\" fill=\"#f4bd5a\"/><circle cx=\"88\" cy=\"54\" r=\"17\" fill=\"#eee\"/><circle cx=\"88\" cy=\"54\" r=\"13\" fill=\"#e0a21b\"/></svg>", "🍛": "<svg viewBox=\"0 0 120 90\"><ellipse cx=\"60\" cy=\"62\" rx=\"54\" ry=\"23\" fill=\"#d6d9de\"/><ellipse cx=\"60\" cy=\"59\" rx=\"50\" ry=\"20\" fill=\"#3f7d3a\"/><ellipse cx=\"45\" cy=\"55\" rx=\"24\" ry=\"15\" fill=\"#fffdf5\"/><circle cx=\"78\" cy=\"46\" r=\"11\" fill=\"#eee\"/><circle cx=\"78\" cy=\"46\" r=\"8\" fill=\"#e0a21b\"/><circle cx=\"93\" cy=\"62\" r=\"11\" fill=\"#eee\"/><circle cx=\"93\" cy=\"62\" r=\"8\" fill=\"#c0392b\"/><circle cx=\"70\" cy=\"69\" r=\"11\" fill=\"#eee\"/><circle cx=\"70\" cy=\"69\" r=\"8\" fill=\"#4e8f2f\"/><circle cx=\"38\" cy=\"33\" r=\"15\" fill=\"#e8b765\"/></svg>", "☕": "<svg viewBox=\"0 0 120 90\"><ellipse cx=\"60\" cy=\"62\" rx=\"54\" ry=\"23\" fill=\"#d6d9de\"/><ellipse cx=\"60\" cy=\"59\" rx=\"50\" ry=\"20\" fill=\"#3f7d3a\"/><path d=\"M80 40q16 2 0 20\" fill=\"none\" stroke=\"#fff\" stroke-width=\"6\"/><path d=\"M40 34h40l-6 32q-14 8-28 0z\" fill=\"#fff\"/><ellipse cx=\"60\" cy=\"34\" rx=\"20\" ry=\"7\" fill=\"#a5673f\"/><path d=\"M52 24q-6-8 0-16M67 24q-6-8 0-16\" fill=\"none\" stroke=\"#bbb\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"};
+const MENU=[["Idli (4 pcs)", 40, "Breakfast", "⚪", "इडली (4 पीस)", "ଇଡଲି (4 ପିସ୍)"], ["Vada (2 pcs)", 30, "Breakfast", "🍩", "वड़ा (2 पीस)", "ବରା (2 ପିସ୍)"], ["Masala Dosa", 60, "Breakfast", "🥞", "मसाला डोसा", "ମସଲା ଦୋସା"], ["Poori Sabzi", 50, "Breakfast", "🫓", "पूरी सब्ज़ी", "ପୁରୀ ତରକାରୀ"], ["Veg Thali", 90, "Meals", "🍛", "वेज थाली", "ଭେଜ୍ ଥାଳି"], ["Tea", 10, "Drinks", "☕", "चाय", "ଚା"]];
+/* =============================================== */
+const $=id=>document.getElementById(id),qty=MENU.map(()=>0);
+$('shop').textContent=document.title=SHOP;$('info').textContent=INFO;
+const total=()=>MENU.reduce((s,m,i)=>s+m[1]*qty[i],0);
+MENU.forEach(([name,price,cat,pic],i)=>{
+  const d=document.createElement('div');d.className='i';d.dataset.c=cat;d.dataset.n=name.toLowerCase();
+  d.innerHTML='<div class="pic" aria-hidden="true"></div><span></span><button type="button" class="add">ADD</button><div class="q" hidden><button type="button" aria-label="Remove one">−</button><output>0</output><button type="button" aria-label="Add one">+</button></div>';
+  const box=d.querySelector('.pic');if(String(pic).startsWith('data:image/')){const im=document.createElement('img');im.src=pic;im.alt='';box.appendChild(im)}else box.innerHTML=ART[pic]||ART['🍛'];
+  const s=d.querySelector('span');s.textContent=name;s.appendChild(document.createElement('b')).textContent='₹'+price;
+  const [add,minus,plus]=d.querySelectorAll('button');
+  const set=v=>{qty[i]=Math.max(0,v);d.querySelector('output').value=qty[i];add.hidden=qty[i]>0;d.querySelector('.q').hidden=!qty[i];
+    paint()};
+  add.onclick=plus.onclick=()=>set(qty[i]+1);minus.onclick=()=>set(qty[i]-1);
+  $('menu').appendChild(d);
+});
+const T={
+en:{bill:'Download bill (PDF)',find:'Search for food',add:'ADD',det:'Delivery details',n:'Your name',p:'Mobile number (10 digits)',del:'Delivery',pick:'Pickup',a:'Delivery address',pin:'PIN code',opt:'(optional)',note:'Note (optional)',payh:'Payment',cod:'Cash on delivery',upi:'UPI / QR',go:'Order on WhatsApp',cart:'Cart',pay:'Pay',nqr:'Shop UPI QR is not added yet.',open:'Open UPI app',info:'Sample menu. Order time: 7 AM to 10 AM',All:'All',Breakfast:'Breakfast',Meals:'Meals',Drinks:'Drinks',e1:'Please add at least one item.',e2:'Please enter your name.',e3:'Please enter a 10 digit mobile number.',e4:'Please enter your address.',e5:'Please enter a 6 digit PIN code.',e6:'Sorry, we do not deliver to this PIN code.',e7:'Shop WhatsApp number is not set yet.'},
+hi:{bill:'बिल डाउनलोड करें (PDF)',find:'खाना खोजें',add:'जोड़ें',det:'डिलीवरी की जानकारी',n:'आपका नाम',p:'मोबाइल नंबर (10 अंक)',del:'डिलीवरी',pick:'खुद ले जाएँगे',a:'डिलीवरी का पता',pin:'पिन कोड',opt:'(ज़रूरी नहीं)',note:'कोई बात (ज़रूरी नहीं)',payh:'भुगतान',cod:'कैश ऑन डिलीवरी',upi:'UPI / QR',go:'WhatsApp पर ऑर्डर करें',cart:'कार्ट',pay:'भुगतान करें',nqr:'दुकान का UPI QR अभी नहीं जुड़ा है।',open:'UPI ऐप खोलें',info:'नमूना मेन्यू। ऑर्डर का समय: सुबह 7 से 10',All:'सभी',Breakfast:'नाश्ता',Meals:'खाना',Drinks:'पेय',e1:'कम से कम एक चीज़ जोड़ें।',e2:'अपना नाम लिखें।',e3:'10 अंकों का मोबाइल नंबर लिखें।',e4:'अपना पता लिखें।',e5:'6 अंकों का पिन कोड लिखें।',e6:'माफ़ कीजिए, इस पिन कोड पर डिलीवरी नहीं है।',e7:'दुकान का WhatsApp नंबर अभी नहीं जुड़ा है।'},
+or:{bill:'ବିଲ୍ ଡାଉନଲୋଡ୍ କରନ୍ତୁ (PDF)',find:'ଖାଦ୍ୟ ଖୋଜନ୍ତୁ',add:'ଯୋଡ଼ନ୍ତୁ',det:'ଡେଲିଭରି ବିବରଣୀ',n:'ଆପଣଙ୍କ ନାମ',p:'ମୋବାଇଲ୍ ନମ୍ବର (10 ଅଙ୍କ)',del:'ଡେଲିଭରି',pick:'ନିଜେ ନେବେ',a:'ଡେଲିଭରି ଠିକଣା',pin:'ପିନ୍ କୋଡ୍',opt:'(ଇଚ୍ଛାଧୀନ)',note:'ଟିପ୍ପଣୀ (ଇଚ୍ଛାଧୀନ)',payh:'ପେମେଣ୍ଟ',cod:'କ୍ୟାସ୍ ଅନ୍ ଡେଲିଭରି',upi:'UPI / QR',go:'WhatsApp ରେ ଅର୍ଡର କରନ୍ତୁ',cart:'କାର୍ଟ',pay:'ପେମେଣ୍ଟ କରନ୍ତୁ',nqr:'ଦୋକାନର UPI QR ଏପର୍ଯ୍ୟନ୍ତ ଯୋଡ଼ାଯାଇନାହିଁ।',open:'UPI ଆପ୍ ଖୋଲନ୍ତୁ',info:'ନମୁନା ମେନୁ। ଅର୍ଡର ସମୟ: ସକାଳ 7 ରୁ 10',All:'ସବୁ',Breakfast:'ଜଳଖିଆ',Meals:'ଭୋଜନ',Drinks:'ପାନୀୟ',e1:'ଅତି କମରେ ଗୋଟିଏ ଜିନିଷ ଯୋଡ଼ନ୍ତୁ।',e2:'ଆପଣଙ୍କ ନାମ ଲେଖନ୍ତୁ।',e3:'10 ଅଙ୍କର ମୋବାଇଲ୍ ନମ୍ବର ଲେଖନ୍ତୁ।',e4:'ଆପଣଙ୍କ ଠିକଣା ଲେଖନ୍ତୁ।',e5:'6 ଅଙ୍କର ପିନ୍ କୋଡ୍ ଲେଖନ୍ତୁ।',e6:'କ୍ଷମା କରନ୍ତୁ, ଏହି ପିନ୍ କୋଡ୍‌ରେ ଡେଲିଭରି ନାହିଁ।',e7:'ଦୋକାନର WhatsApp ନମ୍ବର ଯୋଡ଼ାଯାଇନାହିଁ।'}};
+let L='en',err='';
+const t=k=>T[L][k];
+function paint(){
+  $('go').textContent=(qty.some(x=>x)?t('cart')+' '+qty.reduce((x,y)=>x+y,0)+' · ':'')+t('go')+' · ₹'+total();
+  $('upit').textContent=QR_IMAGE||UPI_ID?t('pay')+' ₹'+total()+(UPI_ID?' · '+UPI_ID:''):t('nqr');
+  $('upilink').hidden=!(UPI_ID&&total());$('upilink').textContent=t('open');
+  $('upilink').href='upi://pay?pa='+encodeURIComponent(UPI_ID)+'&pn='+encodeURIComponent(SHOP)+'&am='+total()+'&cu=INR';
+  $('msg').textContent=err?t(err):'';
+}
+function lang(v){
+  L=T[v]?v:'en';$('bill').textContent=T[L].bill;$('lang').value=L;document.documentElement.lang=L;
+  $('find').placeholder=t('find');$('info').textContent=INFO;$('form').querySelector('h2').textContent=t('det');$('payh').textContent=t('payh');
+  for(const k of ['n','p','a','note'])$(k).placeholder=t(k);
+  $('pin').placeholder=t('pin')+(PINCODES.length?'':' '+t('opt'));
+  $('t').options[0].text=t('del');$('t').options[1].text=t('pick');$('pay').options[0].text=t('cod');$('pay').options[1].text=t('upi');
+  document.querySelectorAll('.i').forEach((d,i)=>{d.querySelector('span').firstChild.textContent=MENU[i][L==='hi'?4:L==='or'?5:0]||MENU[i][0];d.querySelector('.add').textContent=t('add')});
+  for(const b of $('cats').children)b.textContent=t(b.dataset.c)||b.dataset.c;
+  try{localStorage.setItem('lang',L)}catch(e){}
+  paint();show();
+}
+let cat='All';
+const show=()=>document.querySelectorAll('.i').forEach(d=>d.hidden=!((cat==='All'||d.dataset.c===cat)&&(d.dataset.n+' '+d.querySelector('span').textContent.toLowerCase()).includes($('find').value.trim().toLowerCase())));
+['All',...new Set(MENU.map(m=>m[2]))].forEach(c=>{
+  const b=document.createElement('button');b.type='button';b.dataset.c=c;b.textContent=c;if(c===cat)b.className='on';
+  b.onclick=()=>{cat=c;for(const x of $('cats').children)x.classList.toggle('on',x===b);show()};
+  $('cats').appendChild(b);
+});
+$('find').oninput=show;
+if(QR_IMAGE){$('qr').src=QR_IMAGE;$('qr').hidden=false}
+$('pay').onchange=()=>{$('upi').hidden=$('pay').value!=='upi';paint()};
+$('lang').onchange=()=>lang($('lang').value);
+let saved='en';try{saved=localStorage.getItem('lang')||'en'}catch(e){}
+lang(saved);
+$('t').onchange=()=>$('a').hidden=$('pin').hidden=$('t').value==='Pickup';
+$('go').onclick=()=>{
+  const n=$('n').value.trim(),p=$('p').value.replace(/\D/g,''),a=$('a').value.trim(),pin=$('pin').value.trim(),pick=$('t').value==='Pickup';
+  err=!total()?'e1':!n?'e2':p.length!==10?'e3':!pick&&!a?'e4':!pick&&(pin||PINCODES.length)&&!/^\d{6}$/.test(pin)?'e5':!pick&&PINCODES.length&&!PINCODES.includes(pin)?'e6':!WHATSAPP?'e7':'';
+  paint();if(err)return;
+  const lines=MENU.map(([m,r],i)=>qty[i]?`${m} x ${qty[i]} = ₹${r*qty[i]}`:'').filter(Boolean);
+  const note=$('note').value.trim();
+  const text=['New order - '+SHOP,'',...lines,'','Total: ₹'+total(),'Payment: '+($('pay').value==='upi'?'UPI (check your bank app)':'Cash on delivery'),'Name: '+n,'Mobile: '+p,pick?'Pickup':'Delivery: '+a+(pin?', PIN '+pin:''),...(note?['Note: '+note]:[])].join('\n');
+  location.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(text);
+};
+/* Bill: drawn on a canvas so Hindi/Odia names print correctly, then wrapped in a one page PDF */
+function billPdf(jpg,w,h){
+  const enc=x=>new TextEncoder().encode(x),parts=[],off=[];let len=0;
+  const put=x=>{const b=typeof x==='string'?enc(x):x;parts.push(b);len+=b.length};
+  const obj=(n,body,data)=>{off[n]=len;put(n+' 0 obj\n'+body);if(data){put('\nstream\n');put(data);put('\nendstream')}put('\nendobj\n')};
+  const pw=420,ph=Math.round(420*h/w),draw='q '+pw+' 0 0 '+ph+' 0 0 cm /I Do Q';
+  put('%PDF-1.4\n');
+  obj(1,'<</Type/Catalog/Pages 2 0 R>>');obj(2,'<</Type/Pages/Kids[3 0 R]/Count 1>>');
+  obj(3,'<</Type/Page/Parent 2 0 R/MediaBox[0 0 '+pw+' '+ph+']/Resources<</XObject<</I 4 0 R>>>>/Contents 5 0 R>>');
+  obj(4,'<</Type/XObject/Subtype/Image/Width '+w+'/Height '+h+'/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length '+jpg.length+'>>',jpg);
+  obj(5,'<</Length '+draw.length+'>>',enc(draw));
+  const x=len;put('xref\n0 6\n0000000000 65535 f \n'+[1,2,3,4,5].map(i=>String(off[i]).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<</Size 6/Root 1 0 R>>\nstartxref\n'+x+'\n%%EOF');
+  return new Blob(parts,{type:'application/pdf'});
+}
+$('bill').onclick=()=>{
+  const n=$('n').value.trim();
+  err=!total()?'e1':!n?'e2':'';paint();if(err)return;
+  const rows=MENU.map(([m,r],i)=>[m,qty[i],r*qty[i]]).filter(x=>x[1]);
+  const c=document.createElement('canvas');c.width=840;c.height=560+rows.length*56;
+  const g=c.getContext('2d');
+  const text=(v,x,y,size=28,align='left',bold=false,color='#222')=>{g.font=(bold?'700 ':'')+size+'px system-ui,sans-serif';g.textAlign=align;g.fillStyle=color;g.fillText(v,x,y,align==='center'?780:x<100?470:200)};
+  const rule=y=>{g.fillStyle='#ddd';g.fillRect(40,y,760,2)};
+  g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.fillStyle='#7c1d0b';g.fillRect(0,0,c.width,130);
+  text(SHOP,420,62,44,'center',true,'#fff');text('ORDER BILL',420,105,24,'center',false,'#fde68a');
+  text('Customer: '+n,40,190,32,'left',true);
+  text('Date: '+new Date().toLocaleString('en-IN'),40,232,24);
+  rule(260);text('Item',40,300,24,'left',true);text('Qty',620,300,24,'right',true);text('Amount',800,300,24,'right',true);rule(320);
+  let y=368;for(const [m,q,v] of rows){text(m,40,y);text(q,620,y,28,'right');text('₹'+v,800,y,28,'right');y+=56}
+  rule(y-24);text('Total',40,y+26,36,'left',true);text('₹'+total(),800,y+26,36,'right',true);
+  text($('pay').value==='upi'?'Payment: UPI (shop will confirm)':'Payment: Cash on delivery',40,y+80,26);
+  text('Thank you!',420,y+140,30,'center',true,'#c2410c');
+  const jpg=Uint8Array.from(atob(c.toDataURL('image/jpeg',.92).split(',')[1]),x=>x.charCodeAt(0));
+  const a=document.createElement('a');a.href=URL.createObjectURL(billPdf(jpg,c.width,c.height));a.download='Bill.pdf';a.click();
+};
+</script>
+</body>
+</html>
